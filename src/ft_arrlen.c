@@ -1,23 +1,23 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_freecharray.c                                   :+:      :+:    :+:   */
+/*   ft_arrlen.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: lbraga <lbraga@student.42lisboa.com>>      +#+  +:+       +#+        */
+/*   By: lbraga <lbraga@student.42lisboa.com>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2025/11/24 00:11:56 by lbraga            #+#    #+#             */
-/*   Updated: 2025/11/24 20:09:54 by lbraga           ###   ########.fr       */
+/*   Created: 2025/12/07 16:59:43 by lbraga            #+#    #+#             */
+/*   Updated: 2025/12/07 17:05:44 by lbraga           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	ft_freecharray(char **array)
+size_t	ft_arrlen(char **array)
 {
-	int		word;
+	size_t		i;
 
-	word = 0;
-	while (array[word])
-		free(array[word++]);
-	free(array);
+	i = 0;
+	while (array[i])
+		i++;
+	return (i);
 }

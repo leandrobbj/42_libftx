@@ -6,7 +6,7 @@
 /*   By: lbraga <lbraga@student.42lisboa.com>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/04/10 12:47:31 by lbraga            #+#    #+#             */
-/*   Updated: 2025/12/01 22:17:57 by lbraga           ###   ########.fr       */
+/*   Updated: 2025/12/07 13:20:38 by lbraga           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -62,6 +62,10 @@ void	ft_putchar_fd(char c, int fd);
 void	ft_putstr_fd(char *s, int fd);
 void	ft_putendl_fd(char *s, int fd);
 void	ft_putnbr_fd(int n, int fd);
+//get_next_line
+char	*get_next_line(int fd);
+void	find_line(int fd, char **line, char *buffer);
+void	clean_line(char *line, char *buffer);
 //printf
 int		ft_printf(const char *format, ...);
 int		f_chr(int c);
@@ -69,17 +73,17 @@ int		f_str(char *str);
 int		f_ptr(void *ptr);
 int		f_int(int n);
 int		f_uint(size_t n, char c);
-//get_next_line
-char	*get_next_line(int fd);
-void	find_line(int fd, char **line, char *buffer);
-void	clean_line(char *line, char *buffer);
-//novas
+//news
 int		ft_isspace(int c);
+char	**ft_splitspace(char const *s);
 long	ft_atol(const char *nptr);
 long	ft_atol_intoverflow(const char *nptr);
+void	ft_strjoinfree1(char **s1, char const *s2);
+void	ft_strjoinfree2(char **s1, char **s2);
+void	ft_arrfree(char **array);
+size_t	ft_arrlen(char **array);
+void	ft_putstrnul(char *s);
+void	ft_putarrnull(char **array);
 char	*ft_getenv(const char *var, char **env);
-void	ft_freecharray(char **array);
-char	*ft_strjoinfree(char **s1, char const *s2);
-char	**ft_splitspace(char const *s);
 
 #endif

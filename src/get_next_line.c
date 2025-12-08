@@ -6,7 +6,7 @@
 /*   By: lbraga <lbraga@student.42lisboa.com>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/05/23 12:07:55 by lbraga            #+#    #+#             */
-/*   Updated: 2025/12/01 22:18:01 by lbraga           ###   ########.fr       */
+/*   Updated: 2025/12/07 13:18:39 by lbraga           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ char	*get_next_line(int fd)
 		return (NULL);
 	line[0] = '\0';
 	if (*buffer)
-		ft_strjoinfree(&line, buffer);
+		ft_strjoinfree1(&line, buffer);
 	if (!line)
 		return (NULL);
 	find_line(fd, &line, buffer);
@@ -52,7 +52,7 @@ void	find_line(int fd, char **line, char *buffer)
 			return ;
 		}
 		buffer[bytes] = '\0';
-		ft_strjoinfree(line, buffer);
+		ft_strjoinfree1(line, buffer);
 	}
 }
 
